@@ -2,7 +2,7 @@ import React, { useRef, useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { SectionHeading } from "../UI/SectionHeading";
-import { ExternalLink, Github, Code2, Globe, Bot, ArrowUpRight } from "lucide-react";
+import {  Github, Globe, ArrowUpRight } from "lucide-react";
 
 interface Project {
   title: string;

@@ -1,7 +1,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { SectionHeading } from "../UI/SectionHeading";
-import { Briefcase, GraduationCap, Brain } from "lucide-react";
+import { Briefcase,  Brain } from "lucide-react";
 const timeline = [
   // {
   //   role: "Web Developer Intern",
