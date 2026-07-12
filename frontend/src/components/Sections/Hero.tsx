@@ -36,7 +36,7 @@ export const Hero: React.FC = () => {
     if (!containerRef.current || !cardRef.current) return;
     const container = containerRef.current;
     const rect = container.getBoundingClientRect();
-    
+
     // Spotlight position
     const x = e.clientX - rect.left;
     const y = e.clientY - rect.top;
@@ -46,7 +46,7 @@ export const Hero: React.FC = () => {
     const cardRect = cardRef.current.getBoundingClientRect();
     const centerX = cardRect.left + cardRect.width / 2;
     const centerY = cardRect.top + cardRect.height / 2;
-    
+
     const mouseXFromCenter = e.clientX - centerX;
     const mouseYFromCenter = e.clientY - centerY;
 
@@ -92,8 +92,7 @@ export const Hero: React.FC = () => {
 
   return (
     <section
-    
-      id = "hero"
+      id="hero"
       ref={containerRef}
       onMouseMove={handleMouseMove}
       onMouseLeave={handleMouseLeave}
@@ -109,7 +108,6 @@ export const Hero: React.FC = () => {
 
       <div className="container mx-auto px-6 md:px-12 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
-          
           {/* Left: Branding & Core Message */}
           <div className="lg:col-span-7 flex flex-col items-start text-left">
             {/* Availability Badge */}
@@ -119,11 +117,12 @@ export const Hero: React.FC = () => {
               transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
               className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full border border-white/[0.08] bg-white/[0.02] backdrop-blur-md mb-8"
             >
-              <span className="relative flex h-2 w-2">
+             <span className="hidden lg:flex h-2 w-2 relative">
+                
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-400 opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-cyan-400"></span>
               </span>
-              <span className="text-xs font-semibold tracking-wide text-zinc-300 uppercase">
+              <span className="text-xs font-semibold tracking-wide text-zinc-300 uppercase text-center max-w-full">
                 Available for Software Development Projects
               </span>
             </motion.div>
@@ -132,28 +131,47 @@ export const Hero: React.FC = () => {
             <motion.h1
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
+              transition={{
+                duration: 0.6,
+                delay: 0.1,
+                ease: [0.16, 1, 0.3, 1],
+              }}
               className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-white leading-[1.08] mb-6"
             >
               Building Software That <br />
-              <span className="text-gradient-cyan font-extrabold">Solves Business Problems.</span>
+              <span className="text-gradient-cyan font-extrabold">
+                Solves Business Problems.
+              </span>
             </motion.h1>
 
             {/* Business-oriented Paragraph */}
             <motion.p
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
+              transition={{
+                duration: 0.6,
+                delay: 0.2,
+                ease: [0.16, 1, 0.3, 1],
+              }}
               className="text-lg md:text-xl text-zinc-400 mb-10 max-w-2xl leading-relaxed font-normal"
             >
-              I am a <span className="text-white font-medium">Software Engineer</span> focused on building scalable web applications, business platforms and modern full-stack solutions. I transform business requirements into reliable software through clean architecture, thoughtful design and practical AI integrations.
+              I am a{" "}
+              <span className="text-white font-medium">Software Engineer</span>{" "}
+              focused on building scalable web applications, business platforms
+              and modern full-stack solutions. I transform business requirements
+              into reliable software through clean architecture, thoughtful
+              design and practical AI integrations.
             </motion.p>
 
             {/* Action Triggers */}
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.3, ease: [0.16, 1, 0.3, 1] }}
+              transition={{
+                duration: 0.6,
+                delay: 0.3,
+                ease: [0.16, 1, 0.3, 1],
+              }}
               className="flex flex-wrap items-center gap-4 w-full sm:w-auto"
             >
               {/* Primary Call to Action with Magnetic effect */}
@@ -233,7 +251,7 @@ export const Hero: React.FC = () => {
           </div>
 
           {/* Right: Premium Interactive 3D Connected Software Ecosystem */}
-          <div className="lg:col-span-5 flex items-center justify-center relative w-full h-[400px] md:h-[450px] lg:h-[500px]">
+          <div className="hidden lg:flex lg:col-span-5 items-center justify-center relative w-full h-[500px]">
             <motion.div
               ref={cardRef}
               style={{
@@ -250,7 +268,7 @@ export const Hero: React.FC = () => {
               <div className="absolute w-24 h-24 rounded-full bg-cyan-500/10 blur-xl pointer-events-none" />
 
               {/* Floating Ecosystem Nodes */}
-              
+
               {/* Node 1: Laptop (Central Client Hub) */}
               <EcosystemNode
                 delay={0}
@@ -312,26 +330,100 @@ export const Hero: React.FC = () => {
               />
 
               {/* SVG connection lines between nodes */}
-              <svg className="absolute inset-0 w-full h-full pointer-events-none z-0" xmlns="http://www.w3.org/2000/svg">
+              <svg
+                className="absolute inset-0 w-full h-full pointer-events-none z-0"
+                xmlns="http://www.w3.org/2000/svg"
+              >
                 {/* Connections from Central Hub (Client Application) */}
-                <EcosystemConnection fromX={210} fromY={210} toX={92} toY={90} color="rgba(6, 182, 212, 0.15)" strokeDash="4 4" pulseDelay={0} />
-                <EcosystemConnection fromX={210} fromY={210} toX={319} toY={76} color="rgba(6, 182, 212, 0.15)" strokeDash="4 4" pulseDelay={1} />
-                <EcosystemConnection fromX={210} fromY={210} toX={84} toY={369} color="rgba(6, 182, 212, 0.15)" strokeDash="4 4" pulseDelay={2} />
-                <EcosystemConnection fromX={210} fromY={210} toX={361} toY={234} color="rgba(6, 182, 212, 0.15)" strokeDash="4 4" pulseDelay={0.5} />
-                <EcosystemConnection fromX={210} fromY={210} toX={311} toY={360} color="rgba(6, 182, 212, 0.15)" strokeDash="4 4" pulseDelay={1.5} />
+                <EcosystemConnection
+                  fromX={210}
+                  fromY={210}
+                  toX={92}
+                  toY={90}
+                  color="rgba(6, 182, 212, 0.15)"
+                  strokeDash="4 4"
+                  pulseDelay={0}
+                />
+                <EcosystemConnection
+                  fromX={210}
+                  fromY={210}
+                  toX={319}
+                  toY={76}
+                  color="rgba(6, 182, 212, 0.15)"
+                  strokeDash="4 4"
+                  pulseDelay={1}
+                />
+                <EcosystemConnection
+                  fromX={210}
+                  fromY={210}
+                  toX={84}
+                  toY={369}
+                  color="rgba(6, 182, 212, 0.15)"
+                  strokeDash="4 4"
+                  pulseDelay={2}
+                />
+                <EcosystemConnection
+                  fromX={210}
+                  fromY={210}
+                  toX={361}
+                  toY={234}
+                  color="rgba(6, 182, 212, 0.15)"
+                  strokeDash="4 4"
+                  pulseDelay={0.5}
+                />
+                <EcosystemConnection
+                  fromX={210}
+                  fromY={210}
+                  toX={311}
+                  toY={360}
+                  color="rgba(6, 182, 212, 0.15)"
+                  strokeDash="4 4"
+                  pulseDelay={1.5}
+                />
 
                 {/* Infrastructure Connections */}
-                <EcosystemConnection fromX={92} fromY={90} toX={319} toY={76} color="rgba(16, 185, 129, 0.1)" strokeDash="0" pulseDelay={3} />
-                <EcosystemConnection fromX={319} fromY={76} toX={361} toY={234} color="rgba(59, 130, 246, 0.1)" strokeDash="0" pulseDelay={1.2} />
-                <EcosystemConnection fromX={361} fromY={234} toX={311} toY={360} color="rgba(245, 158, 11, 0.1)" strokeDash="0" pulseDelay={2.4} />
-                <EcosystemConnection fromX={84} fromY={369} toX={311} toY={360} color="rgba(168, 85, 247, 0.1)" strokeDash="0" pulseDelay={0.8} />
+                <EcosystemConnection
+                  fromX={92}
+                  fromY={90}
+                  toX={319}
+                  toY={76}
+                  color="rgba(16, 185, 129, 0.1)"
+                  strokeDash="0"
+                  pulseDelay={3}
+                />
+                <EcosystemConnection
+                  fromX={319}
+                  fromY={76}
+                  toX={361}
+                  toY={234}
+                  color="rgba(59, 130, 246, 0.1)"
+                  strokeDash="0"
+                  pulseDelay={1.2}
+                />
+                <EcosystemConnection
+                  fromX={361}
+                  fromY={234}
+                  toX={311}
+                  toY={360}
+                  color="rgba(245, 158, 11, 0.1)"
+                  strokeDash="0"
+                  pulseDelay={2.4}
+                />
+                <EcosystemConnection
+                  fromX={84}
+                  fromY={369}
+                  toX={311}
+                  toY={360}
+                  color="rgba(168, 85, 247, 0.1)"
+                  strokeDash="0"
+                  pulseDelay={0.8}
+                />
               </svg>
             </motion.div>
           </div>
-
         </div>
       </div>
-      
+
       {/* Scroll indicator pointing to next sections */}
       <motion.div
         initial={{ opacity: 0 }}
@@ -382,7 +474,7 @@ const EcosystemNode: React.FC<EcosystemNodeProps> = ({
       className={`absolute flex items-center justify-center p-3 rounded-2xl border backdrop-blur-xl cursor-help z-10 group/node transition-shadow ${color}`}
     >
       {icon}
-      
+
       {/* Node Tooltip Label */}
       <div className="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 px-2.5 py-1 rounded bg-zinc-950 border border-white/10 text-[10px] font-semibold text-zinc-300 tracking-wider uppercase opacity-0 pointer-events-none group-hover/node:opacity-100 transition-opacity duration-200 whitespace-nowrap z-50">
         {title}

@@ -228,7 +228,7 @@ export function WhyWorkWithMe() {
               key={item.value}
               className="rounded-2xl border border-white/[0.05] bg-white/[0.01] p-6 text-center backdrop-blur-2xl transition-all duration-300 hover:border-white/[0.12] hover:bg-white/[0.03]"
             >
-              <div className="text-2xl font-bold text-gradient-cyan">
+              <div className="text-xl font-bold text-gradient-cyan">
                 {item.value}
               </div>
               <div className="mt-2 text-xs font-semibold uppercase tracking-wider text-zinc-500">
