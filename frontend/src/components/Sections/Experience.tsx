@@ -3,30 +3,30 @@ import { motion } from "framer-motion";
 import { SectionHeading } from "../UI/SectionHeading";
 import { Briefcase, GraduationCap, Brain } from "lucide-react";
 const timeline = [
-  {
-    role: "Web Developer Intern",
-    company: "Xplore Intellects",
-    period: "Nov 2024 - May 2025",
-    description:
-      "Worked on real-world client websites using WordPress and WooCommerce. Handled theme customization, responsive design, hosting setup, DNS management, website migrations, and client requirements.",
-    icon: <GraduationCap className="w-5 h-5" />,
-  },
+  // {
+  //   role: "Web Developer Intern",
+  //   company: "Xplore Intellects",
+  //   period: "Nov 2024 - May 2025",
+  //   description:
+  //     "Worked on real-world client websites using WordPress and WooCommerce. Handled theme customization, responsive design, hosting setup, DNS management, website migrations, and client requirements.",
+  //   icon: <GraduationCap className="w-5 h-5" />,
+  // },
 
   {
     role: "Web Developer",
     company: "Xplore Intellects",
-    period: "Jun 2025 - Mar 2026",
+    period: "Nov 2024 - Mar 2026",
     description:
-      "Promoted to full-time Web Developer. Delivered business websites, collaborated with clients, worked on deployment workflows, hosting infrastructure, and expanded into React, Next.js, Express, and full stack development.",
+      "Developed and maintained production websites and web applications for real-world clients. Worked with Wordpress, Woocommerce, Next.js, React, Express.js, website deployment, hosting, DNS management, SEO optimization and client collaboration to deliver high-quality digital solutions.",
     icon: <Briefcase className="w-5 h-5" />,
   },
 
   {
-    role: "AI & Full Stack Development",
-    company: "Personal Projects & Continuous Learning",
+    role: "AI & Application Software Engineer",
+    company: "Independent Projects & Continuous Learning",
     period: "2026 - Present",
     description:
-      "Building modern full stack applications using React, Next.js, Express, PostgreSQL, and AI integrations. Currently expanding expertise through Python, Data Science, Machine Learning, and AI-powered software development.",
+      "Buidling modern full-stack applications using React, Next.js, Express.js, PostgreSQL and AI-powered solutions. Continuously expanding expertise in Python, Data science, Machine Learning and AI-assisted software engineering while developing production-ready applications",
     icon: <Brain className="w-5 h-5" />,
   },
 ];
@@ -69,7 +69,8 @@ export const Experience: React.FC = () => {
                   {item.icon}
                 </div>
 
-                <div className="glass-card p-8 rounded-2xl glass-card-hover">
+                <div className="spotlight-card spotlight-border p-8 rounded-2xl glass-card transition-all duration-300 flex flex-col items-start text-left h-full">
+
                   <div className="flex flex-col md:flex-row md:items-center justify-between mb-4 gap-2">
                     <div>
                       <h3 className="text-xl font-bold text-white">

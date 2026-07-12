@@ -1,7 +1,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { SectionHeading } from "../UI/SectionHeading";
-import { Globe, Server, Wrench, Zap, PenTool } from "lucide-react";
+import { Globe, Server, Wrench, Zap, PenTool, Brain } from "lucide-react";
 const services = [
   {
     title: "Full Stack Development",
@@ -16,9 +16,9 @@ const services = [
     icon: <Zap className="w-8 h-8 text-purple-400" />,
   },
   {
-    title: "UI/UX Design",
+    title: "Responsive Web Design",
     description:
-      "Designing responsive website layouts, user interfaces, and business websites from client requirements using modern design principles and Figma.",
+      "Designing responsive, user-friendly interfaces using modern design principles and transforming client requirements into functional websites",
     icon: <PenTool className="w-8 h-8 text-green-400" />,
   },
   {
@@ -28,15 +28,21 @@ const services = [
     icon: <Server className="w-8 h-8 text-blue-400" />,
   },
   {
-    title: 'Requirements & Client Communication',
+    title: 'Client Collaboration',
     description:
   'Gathering client requirements, proposing solutions, providing project updates, and delivering business-focused websites through effective communication and collaboration.',
     icon: <Wrench className="w-8 h-8 text-pink-400" />,
   },
+   {
+    title: 'AI Integration',
+    description:
+  'Building AI-powered applications using modern APIs, automation workflows, python and intelligent software solutions.',
+    icon: <Brain className="w-8 h-8 text-pink-400" />,
+  },
 ];
 export const Services: React.FC = () => {
   return (
-    <section className="py-24 relative z-10 bg-gradient-to-b from-transparent via-white/[0.02] to-transparent">
+    <section id = "services" className="py-24 relative z-10 bg-gradient-to-b from-transparent via-white/[0.02] to-transparent">
       <div className="container mx-auto px-6 md:px-12">
         <SectionHeading
           title="Areas of Expertise"
@@ -63,8 +69,8 @@ export const Services: React.FC = () => {
                 duration: 0.5,
                 delay: index * 0.1,
               }}
-              className={`glass-card p-8 rounded-2xl flex gap-6 group hover:border-cyan-500/30 transition-colors ${
-                index === 4 ? "md:col-span-2 max-w-2xl mx-auto w-full" : ""
+              className={`glass-card spotlight-card spotlight-border p-8 rounded-2xl flex gap-6 group hover:border-cyan-500/30 transition-colors ${
+                index === 4 ? "md:col-span-1 max-w-2xl mx-auto w-full" : ""
               }`}
             >
               <div className="flex-shrink-0 mt-1">{service.icon}</div>
