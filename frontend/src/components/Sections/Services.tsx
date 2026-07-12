@@ -42,7 +42,7 @@ const services = [
 ];
 export const Services: React.FC = () => {
   return (
-    <section id = "services" className="py-24 relative z-10 bg-gradient-to-b from-transparent via-white/[0.02] to-transparent">
+    <section id = "services" className="py-24 relative z-10 bg-black from-transparent via-white/[0.02] to-transparent">
       <div className="container mx-auto px-6 md:px-12">
         <SectionHeading
           title="Areas of Expertise"

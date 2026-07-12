@@ -17,7 +17,7 @@ import { Services } from "./components/Sections/Services";
 import { Experience } from "./components/Sections/Experience";
 import { Contact } from "./components/Sections/Contact";
 // import ParticleBackground from "./components/Background/ParticleBackground._oldtsx";
-// import HeroBackground from "./components/Background/herobackground";
+import HeroBackground from "./components/Background/herobackground";
 import CustomCursor from "./components/UI/CustomCursor";
 import "./styles/premium-effects.css";
 
@@ -25,7 +25,7 @@ import "./styles/premium-effects.css";
 function HomePage() {
   return (
     <div className="min-h-screen bg-black text-white relative selection:bg-cyan-500/30">
-      {/* <HeroBackground /> */}
+      <HeroBackground />
       <CustomCursor />
 
       <Navbar />

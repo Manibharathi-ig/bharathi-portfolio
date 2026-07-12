@@ -3,6 +3,7 @@ import { motion } from "framer-motion";
 import { SectionHeading } from "../UI/SectionHeading";
 import { Code2, BrainCircuit, ShieldCheck, Cpu } from "lucide-react";
 
+
 interface HighlightItem {
   icon: React.ReactNode;
   title: string;
@@ -35,8 +36,9 @@ const highlights: HighlightItem[] = [
 export const About: React.FC = () => {
   return (
     <section id="about" className="py-24 relative overflow-hidden z-10 bg-black">
+      
       {/* Subtle background glow */}
-      <div className="absolute top-1/2 right-0 w-[450px] h-[450px] bg-cyan-950/20 rounded-full blur-[130px] pointer-events-none -z-10" />
+      <div className="absolute top-1/2 right-0 w-[450px] h-[450px] bg-cyan-950/20 rounded-full blur-[130px] pointer-events-none -z-0" />
 
       <div className="container mx-auto px-6 md:px-12">
         <SectionHeading

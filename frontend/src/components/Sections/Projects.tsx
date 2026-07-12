@@ -89,7 +89,7 @@ export const Projects: React.FC = () => {
   const reduceMotion = useReducedMotion();
 
   return (
-    <section id="projects" className="py-24 relative overflow-hidden bg-black z-10">
+    <section id="projects" className="py-24 relative overflow-hidden bg-black z-0">
       {/* Background glow overlay */}
       <div className="absolute bottom-0 right-0 w-[550px] h-[550px] bg-blue-950/10 rounded-full blur-[140px] pointer-events-none -z-10" />
 

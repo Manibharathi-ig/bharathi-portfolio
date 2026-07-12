@@ -14,7 +14,8 @@ declare module "react" {
       sphereGeometry: any;
       meshBasicMaterial: any;
       ambientLight : any;
-      directionalLight : any
+      directionalLight : any;
+      bufferAttribute : any
     }
   }
 }

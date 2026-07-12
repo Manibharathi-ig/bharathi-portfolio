@@ -62,7 +62,7 @@ export const Contact: React.FC = () => {
     }
   };
   return (
-    <section id="contact" className="py-24 relative z-10">
+    <section id="contact" className="py-24 relative z-10 bg-black">
       <div className="container mx-auto px-6 md:px-12">
         <SectionHeading
           title="Initialize Connection"
@@ -101,7 +101,7 @@ export const Contact: React.FC = () => {
 
               <div className="space-y-6">
                 <a
-                  href="mailto:manibharathixplore@gmail.com"
+                  href="mailto:mani.bharathi.tech03@gmail.com"
                   className="flex items-center gap-4 group"
                 >
                   <div className="w-12 h-12 rounded-full bg-white/5 flex items-center justify-center text-cyan-400 group-hover:bg-cyan-500/20 transition-colors">
@@ -112,7 +112,7 @@ export const Contact: React.FC = () => {
                       Email
                     </p>
                     <p className="text-white font-medium group-hover:text-cyan-400 transition-colors">
-                      manibharathixplore@gmail.com
+                      mani.bharathi.tech03@gmail.com
                     </p>
                   </div>
                 </a>

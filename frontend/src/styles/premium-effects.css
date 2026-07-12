@@ -67,3 +67,29 @@
   .premium-hover:hover { transform: none; }
   .premium-hover::before { animation: none !important; }
 }
+
+.custom-cursor-dot {
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  width: 18px;
+  height: 18px;
+
+  border-radius: 50%;
+
+  background: rgba(120,220,255,0.8);
+
+  box-shadow:
+    0 0 20px rgba(120,220,255,0.8),
+    0 0 60px rgba(120,220,255,0.4);
+
+  pointer-events: none;
+
+  z-index: 9999;
+
+  mix-blend-mode: screen;
+
+  transition:
+    background 0.3s ease;
+}

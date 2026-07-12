@@ -1,6 +1,6 @@
 import React, { useRef, useState } from "react";
 import { motion, useMotionValue, useSpring } from "framer-motion";
-// import HeroBackground from "../Background/herobackground";
+import HeroBackground from "../Background/herobackground";
 import {
   ArrowRight,
   Download,
@@ -99,7 +99,7 @@ export const Hero: React.FC = () => {
       style={spotlightStyle}
       className="relative min-h-screen flex items-center justify-center pt-24 md:pt-32 pb-16 overflow-hidden bg-black bg-grid-pattern bg-aurora z-10 spotlight-card"
     >
-      {/* <HeroBackground /> */}
+      <HeroBackground />
       {/* Background radial gradient layers */}
       <div className="absolute top-0 left-0 w-full h-full pointer-events-none z-0">
         <div className="absolute top-1/4 left-1/4 w-[500px] h-[500px] bg-cyan-500/[0.04] rounded-full blur-[120px]" />
