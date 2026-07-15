@@ -156,7 +156,7 @@ export const Hero: React.FC = () => {
               className="text-lg md:text-xl text-zinc-400 mb-10 max-w-2xl leading-relaxed font-normal"
             >
               I am a{" "}
-              <span className="text-white font-medium">Software Engineer</span>{" "}
+              <span className="text-white font-medium"> Freelance Software Engineer</span>{" "}
               focused on building scalable web applications, business platforms
               and modern full-stack solutions. I transform business requirements
               into reliable software through clean architecture, thoughtful
