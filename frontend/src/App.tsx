@@ -2,6 +2,7 @@
 
 
 import { Routes, Route } from "react-router-dom";
+import DigitalCard from "./pages/DigitalCard";
 
 import Dashboard from "./pages/Dashboard";
 
@@ -12,7 +13,7 @@ import { Hero } from "./components/Sections/Hero";
 import { About } from "./components/Sections/About";
 import { WhyWorkWithMe } from "./components/Sections/WhyWorkWithMe";
 import { Skills } from "./components/Sections/Skills";
-import { Projects } from "./components/Sections/Projects";
+// import { Projects } from "./components/Sections/Projects";
 import { Services } from "./components/Sections/Services";
 import { Experience } from "./components/Sections/Experience";
 import { Contact } from "./components/Sections/Contact";
@@ -35,7 +36,7 @@ function HomePage() {
         <About />
         <WhyWorkWithMe/>
         <Skills />
-        <Projects />
+        {/* <Projects /> */}
         <Services />
         <Experience />
         <Contact />
@@ -52,6 +53,7 @@ export function App() {
       <Route path="/" element={<HomePage />} />
        <Route path="/login" element={<Login />} />
       <Route path="/dashboard" element={<Dashboard />} />
+      <Route path="/card" element={<DigitalCard />} />
     </Routes>
   );
 }
