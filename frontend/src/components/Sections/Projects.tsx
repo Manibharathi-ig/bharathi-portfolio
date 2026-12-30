@@ -68,6 +68,21 @@ const projects: Project[] = [
       isExternal: true,
     },
   },
+  {
+    title: "Scuplt Academy",
+    category: "Freelance client project",
+    description:
+      "Designed and developed a modern service-based website for Sculpt Academy, focusing on responsive user experience, performance optimization, content management, hosting configuration, DNS management and production deployment to establish a strong online presence.",
+    tech: ["WordPress Core", "Elementor", "HTML", "CSS", "JavaScript"],
+    metrics: ["Responsive design", "Optimized Page Speed", "Production Ready"],
+    icon: <Globe className="w-5 h-5 text-pink-400" />,
+    color: "from-pink-500/10 to-transparent",
+    primaryAction: {
+      label: "View Site",
+      path: "https://www.sculptacademy.in/",
+      isExternal: true,
+    },
+  },
   // {
   //   title: "AI Requirement Spec Analyzer",
   //   category: "AI SaaS (In Development)",

@@ -13,23 +13,23 @@ interface HighlightItem {
 const highlights: HighlightItem[] = [
   {
     icon: <Code2 className="w-6 h-6 text-cyan-400" />,
-    title: "Client Platforms",
-    desc: "Building highly interactive web applications using React, Vite, and TypeScript engineered for optimal speed.",
+    title: "Web Applications",
+    desc: "Building modern web applications and responsive interfaces using React, Next.js, TypeScript and modern frontend technologies.",
   },
   {
     icon: <Cpu className="w-6 h-6 text-blue-400" />,
-    title: "Robust Backends",
-    desc: "Designing secure RESTful APIs and database relations with Node.js, Express, PostgreSQL, and Prisma.",
+    title: "Backend Systems",
+    desc: "Designing APIs, databases, authentication and business logic to support reliable full-stack applications.",
   },
   {
     icon: <ShieldCheck className="w-6 h-6 text-emerald-400" />,
-    title: "Enterprise Deployments",
-    desc: "Handling end-to-end setups including cloud hosting, secure SSL configurations, DNS, and server migration.",
+    title: "Business Platforms",
+    desc: "Building dashboards, admin systems, workflows and digital tools tailored to real business operations.",
   },
   {
     icon: <BrainCircuit className="w-6 h-6 text-indigo-400" />,
-    title: "AI Integration",
-    desc: "Connecting systems with large language models and smart data pipelines to automate operations.",
+    title: "AI-Powered Features",
+    desc: "Integrating AI capabilities into software where they can improve workflows, automation and user experiences.",
   },
 ];
 
@@ -42,7 +42,7 @@ export const About: React.FC = () => {
 
       <div className="container mx-auto px-6 md:px-12">
         <SectionHeading
-          title="Engineering Business Value"
+          title="From Business Problems to Software"
           subtitle="Combining systems engineering with intelligent applications to build software that drives company performance."
         />
 
@@ -57,26 +57,35 @@ export const About: React.FC = () => {
             className="lg:col-span-6 space-y-6 text-zinc-400 text-base md:text-lg leading-relaxed text-left"
           >
             <p>
-              I am a software engineer dedicated to building{" "}
-              <strong className="text-white font-semibold">
-                complete digital assets and scalable systems
-              </strong>
-              . My focus is not just writing lines of code, but understanding your business goals and translating them into robust, high-performance web products.
-            </p>
-            <p>
-              From database architecture and api gateways to frontend user interfaces, I manage the{" "}
-              <strong className="text-white font-semibold">
-                entire software lifecycle
-              </strong>
-              . I ensure applications are built for high availability, security, and performance using modern cloud servers.
-            </p>
-            <p>
-              As software evolves, I actively design solutions that integrate{" "}
-              <strong className="text-cyan-400 font-semibold">
-                automation and machine learning
-              </strong>
-              . I build smarter tools by connecting web ecosystems with data pipelines and modern APIs, ensuring your product remains competitive and efficient.
-            </p>
+  I build software around{" "}
+  <strong className="text-white font-semibold">
+    real business needs
+  </strong>
+  — from customer-facing web applications and internal platforms to
+  backend systems and AI-powered integrations. My focus goes beyond
+  writing code; I work to understand the problem, design the right
+  solution, and turn business requirements into reliable software.
+</p>
+
+<p>
+  I work across the{" "}
+  <strong className="text-white font-semibold">
+    full stack
+  </strong>
+  , connecting frontend experiences with APIs, databases,
+  authentication, and deployment. The goal is simple: build software
+  that is maintainable, dependable, and useful in the real world.
+</p>
+
+<p>
+  I’m also exploring how{" "}
+  <strong className="text-cyan-400 font-semibold">
+    AI can make software more useful
+  </strong>
+  {" "}— from intelligent workflows and automation to practical AI
+  integrations. I’m continuously expanding this area as I build,
+  experiment, and learn new technologies.
+</p>
           </motion.div>
 
           {/* Right Side: Interactive Highlights Grid */}

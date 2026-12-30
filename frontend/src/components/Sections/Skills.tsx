@@ -18,76 +18,84 @@ interface SkillCategory {
 
 const skillCategories: SkillCategory[] = [
   {
-    title: "Frontend Architecture",
+    title: "Frontend Development",
     icon: <MonitorSmartphone className="w-5 h-5 text-cyan-400" />,
     skills: [
       "React",
       "Next.js",
       "TypeScript",
+      "JavaScript",
       "Tailwind CSS",
       "Framer Motion",
-      "State Management",
-      "Responsive Layouts",
+      "Responsive UI",
     ],
   },
+
   {
-    title: "Systems & API Engineering",
+    title: "Backend & APIs",
     icon: <Database className="w-5 h-5 text-blue-400" />,
     skills: [
-      "Node.js (Express)",
-      "PostgreSQL",
-      "RESTful APIs",
+      "Node.js",
+      "Express.js",
+      "REST APIs",
       "Prisma ORM",
-      "Database Normalization",
-      "Query Optimization",
-      "Request Validation (Zod)",
+      "PostgreSQL",
+      "Database Design",
+      "Zod Validation",
     ],
   },
+
   {
-    title: "Enterprise Platforms & CMS",
+    title: "Business Platforms",
     icon: <Layout className="w-5 h-5 text-pink-400" />,
     skills: [
-      "WordPress Core",
-      "WooCommerce Architecture",
-      "Odoo ERP Integration",
-      "OpenCart Solutions",
-      "Theme & Plugin Customization",
-      "Payment Gateway Setup",
+      "WordPress",
+      "WooCommerce",
+      "Odoo Integration",
+      "OpenCart",
+      "Admin Dashboards",
+      "Payment Integrations",
+      "API Integrations",
     ],
   },
+
   {
-    title: "Infrastructure & Systems Operations",
+    title: "Deployment & Infrastructure",
     icon: <Cloud className="w-5 h-5 text-purple-400" />,
     skills: [
-      "Cloud Virtual Servers",
-      "SSH & Linux Basics",
-      "Domain Migrations",
-      "DNS Routing & Records",
-      "SSL Configurations",
-      "E-mail Infrastructure Setup",
+      "Git & GitHub",
+      "Vercel",
+      "Render",
+      "Domain Migration",
+      "DNS Configuration",
+      "SSL Configuration",
+      "Cloud Hosting",
     ],
   },
+
   {
-    title: "AI & Modern Development",
+    title: "AI & Automation",
     icon: <Bot className="w-5 h-5 text-emerald-400" />,
     skills: [
-      "Python Programming",
+      "Python",
       "AI API Integration",
       "Prompt Engineering",
-      "AI Assisted Development",
-      "Automated Workflows",
-      
+      "LLM Applications",
+      "AI-Assisted Development",
+      "Workflow Automation",
     ],
   },
+
   {
-    title: "Operational Execution",
+    title: "Development Practices",
     icon: <Lightbulb className="w-5 h-5 text-amber-400" />,
     skills: [
-      "System Architecting",
-      "Requirements Deciphering",
-      "Rapid Feature Prototyping",
-      "Root-Cause Diagnosis",
-      "Direct Stakeholder Alignment",
+      "Requirements Analysis",
+      "Solution Design",
+      "Rapid Prototyping",
+      "Problem Solving",
+      "API Integration",
+      "Technical Documentation",
     ],
   },
 ];
@@ -102,8 +110,8 @@ export const Skills: React.FC = () => {
 
       <div className="container mx-auto px-6 md:px-12">
         <SectionHeading
-          title="Technical Arsenal"
-          subtitle="Enterprise technologies, system engineering capabilities, and strategic platforms built from production delivery."
+          title="Technical Stack"
+          subtitle="The technologies and tools I use to design, build and deploy modern software."
           align="center"
         />
 

@@ -97,7 +97,7 @@ export const Hero: React.FC = () => {
       onMouseMove={handleMouseMove}
       onMouseLeave={handleMouseLeave}
       style={spotlightStyle}
-      className="relative min-h-screen flex items-center justify-center pt-24 md:pt-32 pb-16 overflow-hidden bg-black bg-grid-pattern bg-aurora z-10 spotlight-card"
+      className="relative min-h-screen flex items-center justify-center pt-24 md:pt-32 pb-16 overflow-hidden bg-[#0B0B0B] bg-grid-pattern bg-aurora z-10 spotlight-card"
     >
       <HeroBackground />
       {/* Background radial gradient layers */}
@@ -117,13 +117,12 @@ export const Hero: React.FC = () => {
               transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
               className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full border border-white/[0.08] bg-white/[0.02] backdrop-blur-md mb-8"
             >
-             <span className="hidden lg:flex h-2 w-2 relative">
-                
+              <span className="hidden lg:flex h-2 w-2 relative">
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-400 opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-cyan-400"></span>
               </span>
               <span className="text-xs font-semibold tracking-wide text-zinc-300 uppercase text-center max-w-full">
-                Available for Software Development Projects
+                Available for New Projects
               </span>
             </motion.div>
 
@@ -138,9 +137,9 @@ export const Hero: React.FC = () => {
               }}
               className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-white leading-[1.08] mb-6"
             >
-              Building Software That <br />
-              <span className="text-gradient-cyan font-extrabold">
-                Solves Business Problems.
+              Building Software That Moves <br />
+              <span className="text-gradient-cyan font-extrabold ">
+                Businessess Forward.
               </span>
             </motion.h1>
 
@@ -155,12 +154,13 @@ export const Hero: React.FC = () => {
               }}
               className="text-lg md:text-xl text-zinc-400 mb-10 max-w-2xl leading-relaxed font-normal"
             >
-              I am a{" "}
-              <span className="text-white font-medium"> Freelance Software Engineer</span>{" "}
-              focused on building scalable web applications, business platforms
-              and modern full-stack solutions. I transform business requirements
-              into reliable software through clean architecture, thoughtful
-              design and practical AI integrations.
+              I build{" "}
+              <span className="text-white font-medium">
+                {" "}
+                modern web applications,
+              </span>{" "}
+              business platforms and AI- powered solutions - transforming real
+              world business requirements into reliable, scalable software.
             </motion.p>
 
             {/* Action Triggers */}
@@ -184,7 +184,7 @@ export const Hero: React.FC = () => {
               >
                 <div className="absolute inset-0 bg-gradient-to-r from-cyan-400 via-blue-500 to-indigo-500 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
                 <span className="relative flex items-center gap-2 group-hover:text-white transition-colors duration-300">
-                  View Case Studies{" "}
+                  View My Work{" "}
                   <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                 </span>
               </motion.a>
@@ -194,7 +194,7 @@ export const Hero: React.FC = () => {
                 href="#contact"
                 className="px-8 py-4 rounded-full border border-white/[0.08] bg-white/[0.02] hover:bg-white/[0.06] hover:border-white/[0.15] font-medium text-white transition-all duration-300 text-center w-full sm:w-auto backdrop-blur-md active:scale-95"
               >
-                Initiate Project
+                Start a Project
               </a>
 
               {/* Social Channels / Quick actions */}

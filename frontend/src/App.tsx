@@ -11,9 +11,9 @@ import { Navbar } from "./components/Layout/Navbar";
 import { Footer } from "./components/Layout/Footer";
 import { Hero } from "./components/Sections/Hero";
 import { About } from "./components/Sections/About";
-import { WhyWorkWithMe } from "./components/Sections/WhyWorkWithMe";
+// import { WhyWorkWithMe } from "./components/Sections/WhyWorkWithMe";
 import { Skills } from "./components/Sections/Skills";
-// import { Projects } from "./components/Sections/Projects";
+import { Projects } from "./components/Sections/Projects";
 import { Services } from "./components/Sections/Services";
 import { Experience } from "./components/Sections/Experience";
 import { Contact } from "./components/Sections/Contact";
@@ -34,9 +34,9 @@ function HomePage() {
       <main className="relative">
         <Hero />
         <About />
-        <WhyWorkWithMe/>
+        {/* <WhyWorkWithMe/> */}
         <Skills />
-        {/* <Projects /> */}
+        <Projects />
         <Services />
         <Experience />
         <Contact />
